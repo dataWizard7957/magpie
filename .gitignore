@@ -7,3 +7,4 @@ __pycache__/
 *.db-shm
 data/uploads/
 .DS_Store
+CLAUDE.md
