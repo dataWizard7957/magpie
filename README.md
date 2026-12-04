@@ -16,7 +16,6 @@ Track: **Build for Your World** · Meta Global AI Developer Hackathon
 
 ## Built during the hackathon (Oct 27 – Nov 4, 2026)
 
-Everything in this repository was written during the hackathon:
 
 | Piece | Where | Meta model |
 |---|---|---|
